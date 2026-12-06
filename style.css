@@ -34,3 +34,37 @@ header:after{content:"";position:absolute;bottom:0;left:9%;width:18%;height:1px;
 .panel{border:1px solid #fff;box-shadow:inset 0 0 24px #fff7,0 0 0 1px #a6b5d344,0 0 15px #fff8,0 15px 45px #526a9b21}
 @media(max-width:1000px){.cards article{grid-template-columns:1fr;padding:20px}.cards .glyph{grid-row:auto;margin:0 0 12px}.hero{min-height:500px}}
 @media(max-width:720px){body{background-attachment:scroll}.hero{padding:30px 0 8px;min-height:0;grid-template-columns:1fr;text-align:center;gap:0}.intro{padding-right:0}.art{width:100%;height:auto;aspect-ratio:1.4;max-width:520px;margin:4px auto 0}.art .mascot{object-fit:cover;object-position:center;mask-image:linear-gradient(to bottom,#000 0%,#000 83%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 83%,transparent 100%)}.hero:after{left:-10%;right:-10%;height:80px;bottom:-10px}.hero h1{font-size:clamp(36px,8vw,58px)}.lead{font-size:17px}.actions{gap:12px}.cards article{grid-template-columns:65px 1fr;text-align:left;gap:0 16px;padding:22px 18px}.cards .glyph{grid-row:span 2;width:65px;height:65px}.cards h3{font-size:21px}#security{padding-top:28px}.cards .glyph svg{width:36px}.cards p{font-size:15px}}
+
+/* Celestial 1.0.2 — actual full-width composition; separate interactive HTML. */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+body{background:#e9edf7;background-image:linear-gradient(180deg,#e1e7f4,#f4f6fc 65%,#e2e8f6);background-attachment:scroll}
+body:before{display:none}
+header{width:100%;background:linear-gradient(110deg,#283246,#34425e);min-width:0}
+.nav{max-width:1240px}.nav #links a{font-size:14px}
+.hero-stage{position:relative;isolation:isolate;overflow:hidden;background-color:#e9edf8;background-image:linear-gradient(90deg,#f8f9ff 0%,#f0f3fb 38%,#e5eafa 70%,#d6deef);background-position:center top;background-repeat:no-repeat;background-size:cover}
+.hero-stage.has-celestial{background-image:url('./assets/celestial-hero.webp')}
+.hero-stage:after{content:"";position:absolute;left:0;right:0;bottom:0;height:95px;pointer-events:none;background:linear-gradient(transparent,#e9edf7);z-index:1}
+.hero-stage .hero{width:min(1240px,calc(100% - 80px));min-height:clamp(480px,46vw,690px);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0;padding:50px 0 75px}
+.hero-stage .hero:after{display:none}
+.hero-stage .intro{z-index:3;max-width:625px;padding:0 20px 0 0}
+.hero-stage h1{font:400 clamp(42px,4.1vw,67px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:22px 0}
+.hero-stage h1 em{color:#425a83}
+.hero-stage .lead{font-size:clamp(17px,1.5vw,21px);max-width:540px}
+.hero-stage .art{height:100%;min-height:330px;width:100%;max-width:100%;margin:0;z-index:0;overflow:hidden;aspect-ratio:auto}
+.hero-stage .art .mascot{object-fit:cover;object-position:center;width:100%;height:100%;inset:0;mask-image:radial-gradient(ellipse 72% 67% at 60% 47%,#000 35%,#000 57%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 72% 67% at 60% 47%,#000 35%,#000 57%,transparent 100%)}
+.hero-stage.has-celestial .art{visibility:hidden}
+.hero-stage .pill{font-family:Georgia,serif;font-size:14px;background:#fff9}
+.hero-stage .actions{gap:15px}
+.hero-stage .button{min-height:51px;padding:12px 24px;font-size:15px}
+.hero-stage .small{font-size:12px;max-width:465px}
+#security{padding-top:14px;padding-bottom:48px;width:min(1240px,calc(100% - 80px))}
+#security .eyebrow{display:none}
+#security h2{font-style:italic;margin:8px 0 35px}
+#security .cards{gap:19px}
+#security .cards article{background:linear-gradient(120deg,#eef4ffba,#aab8d6c4 60%,#dce4f5);border:1px solid #fff;box-shadow:0 0 0 1px #e8efff,0 0 20px #fff,0 12px 30px #7589b433,inset 0 0 22px #fff7;min-height:157px;align-content:center}
+#security .cards article h3{font-size:clamp(20px,1.8vw,25px)}
+#security .cards article p{font-family:Georgia,serif;font-size:16px;line-height:1.45}
+.section:not(#security){padding-top:24px;padding-bottom:24px}
+.panel{background:linear-gradient(145deg,#ffffffdc,#e8edf8a6)}
+@media(max-width:1000px){.nav #links a{font-size:12px}.hero-stage .hero{width:calc(100% - 48px)}#security{width:calc(100% - 48px)}}
+@media(max-width:800px){header .nav{min-height:68px}.nav #links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px;background:#29354e;margin:0;align-items:stretch;flex-direction:column}.nav #links.open{display:flex}#menu{display:block;margin-left:auto}.nav #links a{font-size:15px;padding:8px 12px}.nav #links .nav-home{border:0;box-shadow:none;background:transparent}.hero-stage .hero{width:calc(100% - 36px);min-height:0;display:flex;flex-direction:column;gap:0;padding:0 0 28px;text-align:center}.hero-stage.has-celestial{background-image:none}.hero-stage.has-celestial .art{visibility:visible;background-image:linear-gradient(0deg,#e9edf7,transparent 21%),url('./assets/celestial-hero.webp');background-position:center,83% top;background-repeat:no-repeat;background-size:cover,auto 100%}.hero-stage.has-celestial .art>*{visibility:hidden}.hero-stage .art{order:-1;width:calc(100% + 36px);max-width:none;height:clamp(265px,66vw,430px);min-height:0;flex:none}.hero-stage .intro{padding:0;max-width:620px;margin-top:-3px}.hero-stage .eyebrow{font-size:10px;margin:2px 0 8px}.hero-stage .pill{font-size:12px;margin:6px 0}.hero-stage h1{font-size:clamp(37px,7vw,55px);margin:13px 0 17px}.hero-stage .lead{font-size:16px;margin:0 auto}.hero-stage .actions{justify-content:center;margin:22px 0 10px;gap:10px}.hero-stage .button{padding:11px 17px;min-height:46px;font-size:14px}.hero-stage .small{margin:10px auto 0}.hero-stage:after{height:30px}#security{width:calc(100% - 36px);padding-top:15px;padding-bottom:24px}#security h2{gap:10px;font-size:34px;margin-bottom:24px}#security h2:before,#security h2:after{width:45px}.cards{grid-template-columns:1fr!important}#security .cards article{min-height:118px;grid-template-columns:64px 1fr;gap:0 16px;padding:20px}#security .cards article .glyph{width:64px;height:64px;grid-row:span 2;margin:0}#security .cards article h3{font-size:22px}#security .cards article p{font-size:16px}.steps,.split{grid-template-columns:1fr}.panel{padding:23px}}
