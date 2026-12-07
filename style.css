@@ -101,3 +101,6 @@ header{width:100%;background:linear-gradient(110deg,#283246,#34425e);min-width:0
  .manual-layout .command-list li{break-inside:avoid}
  .manual-layout p,.manual-layout li{font-size:10.5pt}
 }
+
+/* Celestial manual edition card */
+.manual-edition{display:flex;gap:14px;align-items:center;margin:20px 0 8px;padding:17px;border-radius:16px;background:linear-gradient(120deg,#fff,#e0e8f9);border:1px solid #fff;box-shadow:0 8px 24px #879dc42b}.manual-edition>span{font-size:36px;color:#647ca7}.manual-edition strong{display:block;font:17px Georgia,serif;letter-spacing:.08em;color:#344d75}.manual-edition small{display:block;color:#536786;margin-top:5px}.manual-teaser .button+.button{margin-left:8px}.manual-page #release-refresh{margin-right:12px}.manual-page .manual-cover{border:2px solid #fff;box-shadow:0 0 32px #b3c5eb70,0 20px 55px #6278a628}@media(max-width:720px){.manual-teaser .button+.button{margin-left:0}.manual-teaser .button{display:flex;justify-content:center}}
