@@ -68,3 +68,36 @@ header{width:100%;background:linear-gradient(110deg,#283246,#34425e);min-width:0
 .panel{background:linear-gradient(145deg,#ffffffdc,#e8edf8a6)}
 @media(max-width:1000px){.nav #links a{font-size:12px}.hero-stage .hero{width:calc(100% - 48px)}#security{width:calc(100% - 48px)}}
 @media(max-width:800px){header .nav{min-height:68px}.nav #links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px;background:#29354e;margin:0;align-items:stretch;flex-direction:column}.nav #links.open{display:flex}#menu{display:block;margin-left:auto}.nav #links a{font-size:15px;padding:8px 12px}.nav #links .nav-home{border:0;box-shadow:none;background:transparent}.hero-stage .hero{width:calc(100% - 36px);min-height:0;display:flex;flex-direction:column;gap:0;padding:0 0 28px;text-align:center}.hero-stage.has-celestial{background-image:none}.hero-stage.has-celestial .art{visibility:visible;background-image:linear-gradient(0deg,#e9edf7,transparent 21%),url('./assets/celestial-hero.webp');background-position:center,83% top;background-repeat:no-repeat;background-size:cover,auto 100%}.hero-stage.has-celestial .art>*{visibility:hidden}.hero-stage .art{order:-1;width:calc(100% + 36px);max-width:none;height:clamp(265px,66vw,430px);min-height:0;flex:none}.hero-stage .intro{padding:0;max-width:620px;margin-top:-3px}.hero-stage .eyebrow{font-size:10px;margin:2px 0 8px}.hero-stage .pill{font-size:12px;margin:6px 0}.hero-stage h1{font-size:clamp(37px,7vw,55px);margin:13px 0 17px}.hero-stage .lead{font-size:16px;margin:0 auto}.hero-stage .actions{justify-content:center;margin:22px 0 10px;gap:10px}.hero-stage .button{padding:11px 17px;min-height:46px;font-size:14px}.hero-stage .small{margin:10px auto 0}.hero-stage:after{height:30px}#security{width:calc(100% - 36px);padding-top:15px;padding-bottom:24px}#security h2{gap:10px;font-size:34px;margin-bottom:24px}#security h2:before,#security h2:after{width:45px}.cards{grid-template-columns:1fr!important}#security .cards article{min-height:118px;grid-template-columns:64px 1fr;gap:0 16px;padding:20px}#security .cards article .glyph{width:64px;height:64px;grid-row:span 2;margin:0}#security .cards article h3{font-size:22px}#security .cards article p{font-size:16px}.steps,.split{grid-template-columns:1fr}.panel{padding:23px}}
+
+.community-button:disabled{opacity:.66;cursor:not-allowed}
+.community-status:empty{display:none}
+.manual-teaser .button{margin:12px 0}
+.manual-page .manual-cover{position:relative;min-height:350px;display:flex;align-items:center;background:linear-gradient(90deg,#f4f6fdd9 5%,#f0f4fbc4 44%,#f0f4fb00 100%),url('./assets/celestial-hero.webp') center/cover;border-radius:24px;overflow:hidden;margin:28px auto;padding:clamp(24px,5vw,64px);border:1px solid #fff;box-shadow:0 12px 42px #566d9f20}
+.manual-cover h1{font:400 clamp(42px,8vw,88px)/1 Georgia,serif;color:#263956;margin:10px 0;letter-spacing:.05em}
+.manual-cover h2{font:400 clamp(23px,4vw,39px)/1.15 Georgia,serif}
+.manual-cover p{max-width:420px}
+.manual-layout{max-width:1000px;margin:0 auto 52px}
+.manual-layout .panel{margin:18px 0;padding:clamp(22px,4vw,38px)}
+.manual-layout h2{font:400 clamp(25px,4vw,35px)/1.2 Georgia,serif;color:#2f4265;margin:0 0 14px}
+.manual-layout h3{color:#40567a;font-size:18px;margin:22px 0 8px}
+.manual-layout p,.manual-layout li{line-height:1.65;color:#364661}
+.manual-layout code{overflow-wrap:anywhere;background:#e6edf9;color:#23385a;border-radius:5px;padding:2px 5px}
+.manual-layout .command-list{display:grid;gap:10px;grid-template-columns:1fr 1fr;padding:0;list-style:none}
+.manual-layout .command-list li{border:1px solid #d9e0f0;background:#ffffff80;border-radius:10px;padding:11px 13px}
+.manual-layout .command-list code{display:block;margin-bottom:5px}
+.manual-toc{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px}
+.release-note{border-top:1px solid #cbd5e8;padding:22px 0;break-inside:avoid}
+.release-note p{white-space:pre-wrap}
+.manual-toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;margin:18px 0}
+@media(max-width:720px){.manual-page .manual-cover{min-height:290px;background-position:64% center}.manual-layout .command-list,.manual-toc{grid-template-columns:1fr}}
+@media print{
+ @page{size:A4;margin:15mm}
+ .manual-page{background:white!important;overflow:visible!important}
+ .manual-page header,.manual-page footer,.manual-toolbar,.manual-page .skip,.manual-page .release-more{display:none!important}
+ .manual-page .wrap,.manual-layout{width:100%;max-width:none;margin:0}
+ .manual-page .manual-cover{min-height:230mm;box-shadow:none;break-after:page;background-color:#eef2fb;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .manual-layout .panel{background:white;box-shadow:none;border:0;padding:0;margin:0 0 18px}
+ .manual-layout h2,.manual-layout h3{break-after:avoid}
+ .manual-layout .command-list li{break-inside:avoid}
+ .manual-layout p,.manual-layout li{font-size:10.5pt}
+}
