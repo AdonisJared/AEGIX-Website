@@ -20,9 +20,9 @@
    if(!r.ok||data.status!=='ok'||data.scope!=='website')throw Error();
    state={latency:Math.round(performance.now()-start),bot:'unknown',at:Date.now()};
    render();
-   const check=await fetch('./service-status.json',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(6000)});
+   try{const check=await fetch('./service-status.json',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(6000)});
    const result=await check.json();
-   if(check.ok&&result.bot==='online')state.bot='online';
+   if(check.ok&&result.bot==='online')state.bot='online';}catch{/* Keep the independently verified website status. */}
   }catch{state=null;}
   finally{busy=false;render();}
  }
